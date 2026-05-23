@@ -1,0 +1,44 @@
+<!-- 問題：
+以下の条件でHTMLとCSSを書いてください。
+
+・h1で「Flexboxの練習」と表示
+・class="container" のdivを1つ作る
+  - display: flex を指定する
+  - 背景色：lightgray
+  - padding：10px
+・containerの中にclass="item" のdivを3つ作る
+  - 背景色：white
+  - margin：10px
+  - padding：20px
+・各itemの中にpで「アイテム1」「アイテム2」「アイテム3」と表示
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>04_css_flexbox.html</title>
+        <style>
+            .container {display: flex;
+                        background-color: lightgray;
+                        padding: 10px;}
+            .item {background-color: white;
+                   margin: 10px;
+                   padding: 20px;}
+        </style>
+    </head>
+    <body>
+        <h1>Flexboxの練習</h1>
+        <div class="container">
+            <div class="item">
+                <p>アイテム１</p>
+            </div>
+            <div class="item">
+                <p>アイテム２</p>
+            </div>
+            <div class="item">
+                <p>アイテム３</p>
+            </div>
+        </div>
+    </body>
+</html>

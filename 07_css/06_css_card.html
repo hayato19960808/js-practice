@@ -1,0 +1,54 @@
+<!-- 問題：
+以下の条件でHTMLとCSSを書いてください。
+
+・h1で「カードレイアウト」と表示
+・class="container" のdivを1つ作る
+  - display: flex を指定
+  - padding：20px
+・containerの中にclass="card" のdivを3つ作る
+  - 横幅：200px
+  - 背景色：white
+  - margin：10px
+  - padding：20px
+  - 角を丸くする（border-radius：8px）
+  - 影をつける（box-shadow：0 2px 4px gray）
+・各cardの中に
+  - h2で「カード1」「カード2」「カード3」
+  - pで「説明テキストです。」と表示
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>06_css_card.html</title>
+        <style>
+            .container {display: flex;
+                        padding: 20px;}
+
+            .card {width: 200px;
+                   background-color: white;
+                   margin: 10px;
+                   padding: 20px;
+                   border-radius: 8px;
+                   box-shadow: 0 2px 4px gray;}
+        </style>
+    </head>
+    <body>
+        <h1>カードレイアウト</h1>
+        <div class="container">
+            <div class="card">
+                <h2>カード1</h2>
+                <p>説明テキストです。</p>
+            </div>
+            <div class="card">
+                <h2>カード2</h2>
+                <p>説明テキストです。</p>
+            </div>
+            <div class="card">
+                <h2>カード3</h2>
+                <p>説明テキストです。</p>
+            </div>
+        </div>
+    </body>
+</html>

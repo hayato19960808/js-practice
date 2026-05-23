@@ -1,0 +1,38 @@
+/*
+<!-- 09_css_link.html の問題：
+以下の条件でHTMLとCSSを別ファイルに分けて書いてください。
+
+・h1で「CSSファイルの分離」と表示
+・class="container" のdivを1つ作る
+  - display: flex
+  - padding：20px
+・containerの中にclass="card" のdivを3つ作る
+  - 背景色：white
+  - padding：20px
+  - margin：10px
+  - border-radius：8px
+  - box-shadow：0 2px 4px gray
+  - hoverで背景色をlightblueに変える
+  - transitionで0.3秒
+・各cardの中にh2とpを1つずつ
+  - 内容は自由でOK
+-->
+*/
+
+.container {
+    display: flex;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px gray;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: lightblue;
+}

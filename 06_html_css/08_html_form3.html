@@ -1,0 +1,56 @@
+<!-- 問題：
+以下の構造をHTMLで書いてください。
+
+・ページタイトルは「会員登録」
+・h1で「会員登録フォーム」と表示
+・以下の入力フォームを作る
+  - ユーザー名の入力欄（テキスト）
+  - メールアドレスの入力欄（メール）
+  - 年齢の入力欄（数字）
+  - 登録ボタン
+・バリデーションも追加する
+  - どれか1つでも空なら「すべて入力してください」
+  - 年齢が18未満なら「18歳以上のみ登録できます」
+  - 問題なければ「登録完了！」
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>会員登録</title>
+    </head>
+    <body>
+        <h1>会員登録フォーム</h1>
+        <form>
+            <label>ユーザー名</label>
+            <input id="name" type="text">
+
+            <label>メールアドレス</label>
+            <input id="mail" type="email">
+
+            <label>年齢</label>
+            <input id="age" type="number">
+
+            <button id="btn" type="button">登録</button>
+        </form>
+        <script>
+            const name = document.getElementById("name");
+            const mail = document.getElementById("mail");
+            const age = document.getElementById("age");
+            const btn = document.getElementById("btn");
+
+            btn.addEventListener("click", ()=> {
+                if(!name.value || !mail.value || !age.value){
+                    window.alert("全て入力してください。");
+                    return;
+                }
+                if(Number(age.value) < 18){
+                    window.alert("18歳以上のみ登録できます");
+                    return;
+                }
+                window.alert("登録完了");
+            });
+        </script>
+    </body>
+</html>

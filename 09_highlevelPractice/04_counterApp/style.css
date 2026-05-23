@@ -1,0 +1,62 @@
+/*
+bodyに padding: 20px / font-family: sans-serif / text-align: center
+h1の文字色は navy
+id="count" は font-size: 80px / font-weight: bold / color: navy
+buttonは padding: 8px 24px / margin: 8px / font-size: 18px / border-radius: 4px / border: none / cursor: pointer / transition: 0.3s
+id="incrementBtn" は background-color: green / color: white / hoverで darkgreen
+id="decrementBtn" は background-color: red / color: white / hoverで darkred
+id="resetBtn" は background-color: gray / color: white / hoverで darkgray
+*/
+
+body {
+    padding: 20px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: navy;
+}
+
+#count {
+    font-size: 80px;
+    font-weight: bold;
+    color: navy;
+}
+
+button {
+    padding: 8px 24px;
+    margin: 8px;
+    font-size: 18px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#incrementBtn {
+    background-color: green;
+    color: white;
+}
+
+#incrementBtn:hover {
+    background-color: darkgreen;
+}
+
+#decrementBtn {
+    background-color: red;
+    color: white;
+}
+
+#decrementBtn:hover {
+    background-color: darkred;
+}
+
+#resetBtn {
+    background-color: gray;
+    color: white;
+}
+
+#resetBtn:hover {
+    background-color: darkgray;
+}

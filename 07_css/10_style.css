@@ -1,0 +1,46 @@
+/*
+<!-- 問題：
+HTMLとCSSを別ファイルに分けて
+プロフィールページを作ってください。
+
+・h1で自分の名前を表示
+  - 文字色：navy
+  - 文字サイズ：32px
+・class="profile" のdivを1つ作る
+  - 背景色：white
+  - padding：20px
+  - border-radius：8px
+  - box-shadow：0 2px 4px gray
+  - 横幅：400px
+  - margin：20px
+・profileの中に
+  - pで「職業：〇〇」
+  - pで「趣味：〇〇」
+  - pで「一言：〇〇」
+  - aタグで「GitHubはこちら」（別タブで開く）
+    - hoverで文字色が変わる
+    - transitionで0.3s
+-->
+*/
+
+h1 {
+    color: navy;
+    font-size: 32px;
+    }
+
+.profile {
+         background-color: white;
+         padding: 20px;
+         border-radius: 8px;
+         box-shadow: 0 2px 4px gray;
+         width: 400px;
+         margin: 20px;
+         }
+a   {
+    transition: 0.3s;
+    }
+
+a:hover {
+        color: blue;
+
+        }

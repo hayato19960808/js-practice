@@ -1,0 +1,35 @@
+<!-- 問題：
+以下の条件でHTMLとCSSを書いてください。
+
+・h1で「ホバーの練習」と表示
+・buttonを1つ作る
+  - 背景色：blue
+  - 文字色：white
+  - padding：10px 20px
+  - border-radius：8px
+  - hoverで背景色をdarkblueに変える
+  - transitionで0.3秒かけてなめらかに変化させる
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>07_css_hover.html</title>
+        <style>
+            button {background-color: blue;
+                    color: white;
+                    padding: 10px 20px;
+                    border-radius: 8px;}
+
+
+            button:hover { background-color: darkblue;
+                            transition: 0.3s;}
+
+        </style>
+    </head>
+    <body>
+        <h1>ホバーの練習</h1>
+        <button type="button">ボタン</button>
+    </body>
+</html>

@@ -1,0 +1,43 @@
+<!-- 09_css_link.html の問題：
+以下の条件でHTMLとCSSを別ファイルに分けて書いてください。
+
+・h1で「CSSファイルの分離」と表示
+・class="container" のdivを1つ作る
+  - display: flex
+  - padding：20px
+・containerの中にclass="card" のdivを3つ作る
+  - 背景色：white
+  - padding：20px
+  - margin：10px
+  - border-radius：8px
+  - box-shadow：0 2px 4px gray
+  - hoverで背景色をlightblueに変える
+  - transitionで0.3秒
+・各cardの中にh2とpを1つずつ
+  - 内容は自由でOK
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="09_style.css">
+    </head>
+    <body>
+        <h1>CSSファイルの分離</h1>
+        <div class="container">
+            <div class="card">
+                <h2>好きな食べ物</h2>
+                <p>寿司</p>
+            </div>
+            <div class="card">
+                <h2>好きな趣味</h2>
+                <p>ゲーム</p>
+            </div>
+            <div class="card">
+                <h2>嫌いな食べ物</h2>
+                <p>ピーマン</p>
+            </div>
+        </div>
+    </body>
+</html>

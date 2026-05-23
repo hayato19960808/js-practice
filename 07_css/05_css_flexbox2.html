@@ -1,0 +1,38 @@
+<!-- 問題：
+以下の条件でHTMLとCSSを書いてください。
+
+・h1で「ナビゲーションバー」と表示
+・class="nav" のdivを1つ作る
+  - display: flex を指定
+  - 背景色：navy
+  - padding：10px
+  - 要素を両端に配置する（justify-content）
+・navの中にaタグを3つ作る
+  - テキストは「ホーム」「about」「お問い合わせ」
+  - 文字色：white
+  - margin：10px
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>05_css_flexbox2.html</title>
+        <style>
+            .nav {display: flex;
+                background-color: navy;
+                padding: 10px;
+                justify-content: space-between;}
+            a {color: white;
+                margin: 10px;}
+        </style>
+    </head>
+    <body>
+        <h1>ナビゲーションバー</h1>
+        <div class="nav">
+            <a>ホーム</a>
+            <a>about</a>
+            <a>お問い合わせ</a>
+        </div>
+    </body>
+</html>

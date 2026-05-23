@@ -1,0 +1,51 @@
+<!-- 問題：
+以下の構造をHTMLで書いてください。
+
+・ページタイトルは「ログイン」
+・h1で「ログインフォーム」と表示
+・以下の入力フォームを作る
+  - ユーザー名の入力欄（テキスト）
+  - パスワードの入力欄（パスワード）
+  - ログインボタン
+・バリデーションも追加する
+  - どちらかが空なら「入力してください」
+  - パスワードが8文字未満なら「パスワードは8文字以上にしてください」
+  - 問題なければ「ログイン成功！」
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>ログイン</title>
+    </head>
+    <body>
+        <h1>ログインフォーム</h1>
+        <form>
+            <label>ユーザー名</label>
+            <input id="name" type="name">
+
+            <label>パスワード</label>
+            <input id="password" type="password">
+
+            <button id="btn" type="button">ログイン</button>
+        </form>
+        <script>
+            const name = document.getElementById("name");
+            const password = document.getElementById("password");
+            const btn = document.getElementById("btn");
+
+            btn.addEventListener("click", () => {
+                if(!name.value || !password.value){
+                    window.alert("入力してください。");
+                    return;
+                }
+                if(password.value.length < 8){
+                    window.alert("パスワードは8文字以上にしてください");
+                    return;
+                }
+                window.alert("ログイン成功！");
+            });
+        </script>
+    </body>
+</html>

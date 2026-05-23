@@ -1,0 +1,45 @@
+<!-- 問題：
+以下の条件でHTMLとCSSを書いてください。
+
+・h1で「カードホバー」と表示
+・class="card" のdivを3つ作る
+  - 背景色：white
+  - padding：20px
+  - margin：10px
+  - border-radius：8px
+  - box-shadow：0 2px 4px gray
+  - hoverで背景色をlightblueに変える
+  - transitionで0.3秒かけてなめらかに変化させる
+・各cardの中にpで「カード1」「カード2」「カード3」と表示
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>08_css_hover2.html</title>
+        <style>
+            .card {background-color: white;
+                   padding: 20px;
+                   margin: 10px;
+                   border-radius: 8px;
+                   box-shadow: 0 2px 4px gray;
+                   transition: 0.3s;}
+            .card:hover {
+                background-color: lightblue;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>カードホバー</h1>
+        <div class="card">
+            <p>カード１</p>
+        </div>
+        <div class="card">
+            <p>カード２</p>
+        </div>
+        <div class="card">
+            <p>カード３</p>
+        </div>
+    </body>
+</html>

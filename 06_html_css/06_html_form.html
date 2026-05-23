@@ -1,0 +1,50 @@
+<!-- 問題：
+以下の構造をHTMLで書いてください。
+
+・ページタイトルは「お問い合わせ」
+・h1で「お問い合わせフォーム」と表示
+・以下の入力フォームを作る
+  - 名前の入力欄（テキスト）
+  - メールアドレスの入力欄（メール）
+  - 送信ボタン
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>お問い合わせ</title>
+    </head>
+    <body>
+        <h1>お問い合わせフォーム</h1>
+        <form>
+            <label>名前</label>
+            <input id="name" type="text">
+
+            <label>メール</label>
+            <input id="email" type="email">
+
+            <button id="btn" type="button">送信</button>
+        </form>
+        <script>
+            const name = document.getElementById("name");
+            const email = document.getElementById("email");
+            const btn = document.getElementById("btn");
+
+            btn.addEventListener("click" , () => {
+                if(!name.value || !email.value){
+                    window.alert("必要な情報が入力されていません。");
+                    return;
+                }
+                if(name.value.length < 3){
+                    window.alert("名前が短すぎます");
+                    return;
+                }
+                if(!email.value.includes("@")){
+                    window.alert("メールアドレスが正しくありません。"); 
+                }
+                window.alert("正しく入力されました。");
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,39 @@
+/*
+全体のフォントは font-family: sans-serif
+bodyに padding: 20px
+h1の文字色は navy
+inputは padding: 8px / width: 200px / border-radius: 4px
+buttonは padding: 8px 16px / background-color: navy / 文字色: white / border-radius: 4px / hoverで背景色をdarknavyに / transition: 0.3s
+liは list-style: none / background-color: white / padding: 12px / margin: 8px 0 / border-radius: 8px / box-shadow: 0 2px 4px gray / display: flex / justify-content: space-between
+削除ボタンは color: re  d / background: none / border: none / cursor: pointer
+*/
+
+body { padding: 20px;}
+
+h1 { color: navy;}
+
+input { padding: 8px;
+        width: 200px;
+        border-radius: 4px;}
+
+button { padding: 8px 16px;
+         background-color: navy;
+         color: white;
+         border-radius: 4px;
+         transition: 0.3s;}
+
+button:hover { background-color: darkblue;}
+
+li { list-style: none;
+     background-color: white;
+     padding: 12px;
+     margin: 8px 0;
+     border-radius: 8px;
+     box-shadow: 0 2px 4px gray;
+     display: flex;
+     justify-content: space-between;
+     transition: 0.3s;}
+
+li:hover {
+        background-color: gray;
+}
