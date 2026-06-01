@@ -1,0 +1,32 @@
+<!--
+ページタイトルは「映画レビュー」
+h1で「映画レビュー」と表示
+テキストの入力欄（id="titleInput"）placeholder は「映画タイトル」
+数字の入力欄（id="ratingInput"）placeholder は「評価（1〜5）」
+テキストの入力欄（id="commentInput"）placeholder は「コメント」
+登録ボタン（id="addBtn"）
+id="list" のdivを1つ作る
+CSSとJSを読み込む
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>映画レビュー</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>映画レビュー</h1>
+
+        <input id="titleInput" type="text" placeholder="映画タイトル">
+        <input id="ratingInput" type="number" placeholder="評価（1〜5）">
+        <input id="commentInput" type="text" placeholder="コメント">
+        <button id="addBtn">登録</button>
+
+        <div id="list">
+
+        </div>
+        <script src="app.js"></script>
+    </body>
+</html>
